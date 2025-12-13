@@ -1,0 +1,96 @@
+# 🚀 CryptoM5 – Crypto Trade Agency Website
+
+CryptoM5 is a **static cryptocurrency trading website UI** built using **pure HTML**.
+This project demonstrates a **complete website wireframe** including homepage layout, features, pricing plans, traders section, articles, contact form, map integration, and embedded video.
+
+---
+
+https://html-cryptowireframe.netlify.app/
+
+## 📌 Project Overview
+
+* 🔹 Website Name: **CryptoM5**
+* 🔹 Project Type: **Static Website / UI Design**
+* 🔹 Purpose: **Practice HTML layout & web structure**
+* 🔹 Design Style: **Table-based wireframe layout**
+* 🔹 Target: **Beginner-friendly HTML project**
+
+---
+
+## 🛠️ Technologies Used
+
+* **HTML5**
+* **Basic Web Elements**
+
+  * Tables
+  * Forms
+  * Images
+  * Buttons
+  * Iframes (YouTube & Google Maps)
+
+---
+
+## 📂 Project Structure
+
+```
+CryptoM5/
+│
+├── index.html
+└── photos/
+    ├── crypto.jpg
+    ├── WALLETS.png
+    ├── TRADE.png
+    ├── Exchange.png
+    ├── PROCESSING.png
+    ├── ANALYSIS.png
+    ├── CRYPTO.png
+    ├── logo.png
+    ├── (other images)
+```
+
+> ⚠️ **Note:** Make sure the `photos` folder is present in the same directory as `index.html`.
+
+---
+
+## ✨ Website Sections
+
+* ✅ Header & Navigation Bar
+* ✅ Hero Section (Crypto Trade Agency)
+* ✅ Features Section
+* ✅ About Us
+* ✅ Traders Team
+* ✅ Skills (Range Inputs)
+* ✅ Pricing Plans
+* ✅ Top Traders List
+* ✅ Video Section (YouTube Embed)
+* ✅ Articles / Blog Cards
+* ✅ Contact Form
+* ✅ Google Map Location
+
+---
+
+## ▶️ How to Run the Project
+
+1. Download or clone the repository
+2. Open the folder
+3. Double-click `index.html`
+4. The website will open in your browser
+
+---
+
+## 🎯 Learning Outcomes
+
+* Understanding **HTML page structure**
+* Working with **tables for layouts**
+* Using **images, forms, iframes**
+* Creating a **multi-section website**
+* Beginner-level **real project practice**
+
+---
+
+## 📸 Preview
+
+> Open `index.html` in your browser to see the full website UI.
+
+---
+
